@@ -1,9 +1,13 @@
+using ViewModels.User;
+
 namespace Views.Discounts;
 
-public partial class DiscountsForYou : ContentPage
+public partial class DiscountsForYouPage : ContentPage
 {
-	public DiscountsForYou()
-	{
-		InitializeComponent();
-	}
+    public DiscountsForYouPage() : this(new DiscountsForYouViewModel()) { }
+    public DiscountsForYouPage(DiscountsForYouViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
 }

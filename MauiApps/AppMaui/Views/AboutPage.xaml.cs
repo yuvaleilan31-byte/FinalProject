@@ -1,9 +1,13 @@
-namespace AppMaui.Views;
+using ViewModels;
+
+namespace Views;
 
 public partial class AboutPage : ContentPage
 {
-	public AboutPage()
-	{
-		InitializeComponent();
-	}
+    public AboutPage() : this(new AboutViewModel()) { }
+    public AboutPage(AboutViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
 }

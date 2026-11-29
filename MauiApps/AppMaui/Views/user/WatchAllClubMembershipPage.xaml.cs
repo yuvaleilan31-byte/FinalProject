@@ -1,9 +1,14 @@
-namespace AppMaui.Views.Discounts;
+using ViewModels;
+using ViewModels.User;
+
+namespace Views.Discounts;
 
 public partial class WatchAllClubMembershipPage : ContentPage
 {
-	public WatchAllClubMembershipPage()
-	{
-		InitializeComponent();
-	}
+    public WatchAllClubMembershipPage() : this(new WatchAllClubMembershipViewModel()) { }
+    public WatchAllClubMembershipPage(WatchAllClubMembershipViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
 }

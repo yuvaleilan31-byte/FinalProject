@@ -1,9 +1,14 @@
-namespace AppMaui.Views;
+using ViewModels;
+using ViewModels.User;
+
+namespace Views;
 
 public partial class UpdatePasswordPage : ContentPage
 {
-	public UpdatePasswordPage()
-	{
-		InitializeComponent();
-	}
+    public UpdatePasswordPage() : this(new UpdatePasswordViewModel()) { }
+    public UpdatePasswordPage(UpdatePasswordViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
 }

@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace AppMaui.ViewModels.Admin
+namespace ViewModels.Admin
 {
-    internal class WatchUserInquiriesPageViewModel
+    public class WatchUserInquiriesViewModel
     {
     }
 }

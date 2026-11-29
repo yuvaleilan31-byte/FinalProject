@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace AppMaui.ViewModels
+namespace ViewModels
 {
-    internal class LoginViewModel
+    public class LoginViewModel
     {
     }
 }

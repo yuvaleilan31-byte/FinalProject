@@ -1,9 +1,13 @@
-namespace AppMaui.Views;
+using ViewModels;
+
+namespace Views;
 
 public partial class LoginPage : ContentPage
 {
-	public LoginPage()
-	{
-		InitializeComponent();
-	}
+    public LoginPage() : this(new LoginViewModel()) { }
+    public LoginPage(LoginViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
 }

@@ -1,10 +1,38 @@
 <ContentPage x:Class="Views.RegisterPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+xmlns:vm="clr-namespace:ViewModels"
+x:DataType="vm:RegisterViewModel"
              Title="RegisterPage">
     <VerticalStackLayout>
+        <Label 
+     Text="Register page"
+     VerticalOptions="Center" 
+     HorizontalOptions="Center" />
+        <Entry Text="" 
+Placeholder="enter username" 
+Keyboard="Numeric" />
+        <Label 
+     Text="Register page"
+     VerticalOptions="Center" 
+     HorizontalOptions="Center" />
+        <Entry Text="" 
+Placeholder="enter email" 
+Keyboard="Numeric" />
+        <Label 
+     Text="Register page"
+     VerticalOptions="Center" 
+     HorizontalOptions="Center" />
+        <Entry Text="" 
+Placeholder="enter full name" 
+Keyboard="Numeric" />
         <Label 
             Text="Register page"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
+        <Entry Text="" 
+       Placeholder="enter password" 
+       Keyboard="Numeric" />
         
     </VerticalStackLayout>
 </ContentPage>

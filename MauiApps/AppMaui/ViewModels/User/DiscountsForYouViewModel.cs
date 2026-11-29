@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace AppMaui.ViewModels.User
+namespace ViewModels.User
 {
-    internal class DiscountsForYouViewModel
+    public class DiscountsForYouViewModel
     {
     }
 }

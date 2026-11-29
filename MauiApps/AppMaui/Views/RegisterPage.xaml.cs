@@ -1,9 +1,13 @@
-namespace AppMaui.Views;
+using ViewModels;
+
+namespace Views;
 
 public partial class RegisterPage : ContentPage
 {
-	public RegisterPage()
-	{
-		InitializeComponent();
-	}
+    public RegisterPage() : this(new RegisterViewModel()) { }
+    public RegisterPage(RegisterViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = viewModel;
+    }
 }
