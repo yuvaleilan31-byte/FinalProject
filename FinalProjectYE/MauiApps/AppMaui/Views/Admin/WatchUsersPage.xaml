@@ -6,7 +6,10 @@ x:DataType="vm:WatchUsersViewModel"
              Title="WatchUsersPage">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to .NET MAUI!"
+            Text="תפקיד המסך: צפייה ברשימת המשתמשים 
+במערכת תיאור המסך: המסך מציג את המשתמשים הרשומים באפליקציה לצורכי ניהול וצפייה. ניתן לעיין בפרטי המשתמשים, לחפש משתמש ספציפי ולבצע פעולות ניהול בסיסיות. 
+אלמנטים במסך: רשימת משתמשים עם שם, אימייל וסטטוס חשבון, שדה חיפוש משתמשים. כפתור בתוך בלוק המשתמש עם אפשרות לחסום אותו.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

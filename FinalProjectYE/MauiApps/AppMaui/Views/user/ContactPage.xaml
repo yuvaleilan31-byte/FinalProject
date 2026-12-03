@@ -7,7 +7,9 @@ x:DataType="vm:ContactViewModel"
              Title="ContactPage">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to .NET MAUI!"
+            Text="תיאור המסך: המסך מאפשר למשתמש ליצור קשר עם שירות הלקוחות או מפעילי האפליקציה. ניתן למלא הודעה או פנייה ולשלוח אותה, וכן לצפות בפרטי התקשרות זמינים. 
+אלמנטים במסך: שדה קלט לנושא הפנייה, שדה קלט לתוכן ההודעה, כפתור שליחת פנייה, תוויות עם פרטי יצירת קשר (כגון אימייל או טלפון).
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

@@ -6,7 +6,11 @@ x:DataType="vm:AddClubMembershipViewModel"
              Title="AddClubMembershipPage">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to .NET MAUI!"
+            Text="תפקיד המסך: הוספת חברות מועדון לקוחות 
+תיאור המסך: המסך מאפשר למשתמש לצרף כרטיס או חברות במועדון לקוחות חדש לחשבון שלו. ניתן להזין את פרטי המועדון ומספר החברות ולשמור אותם לשימוש עתידי.
+אלמנטים במסך: שורה נפתחת לבחירת מועדון לקוחות, שדה קלט למספר חברות או כרטיס מועדון, כפתור שמירה/הוספת חברות.
+
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

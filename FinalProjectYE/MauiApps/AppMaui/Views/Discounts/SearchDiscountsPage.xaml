@@ -6,7 +6,10 @@ x:DataType="vm:SearchDiscountsViewModel"
              Title="SearchDiscountsPage">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to .NET MAUI!"
+            Text="תפקיד המסך: חיפוש הנחות, הטבות וקופונים 
+תיאור המסך: המסך מאפשר למשתמש לחפש ולסנן הנחות, הטבות וקופונים זמינים לפי מילות מפתח או קטגוריות. ניתן לעיין בתוצאות החיפוש ולבחור הטבה לפרטים נוספים או למימוש. 
+אלמנטים במסך: שדה קלט לחיפוש הנחות או קופונים, רשימת תוצאות עם שם ההטבה, אחוז/סכום ההנחה ותוקף, שורה נפתחת או כפתורי סינון לפי קטגוריה.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

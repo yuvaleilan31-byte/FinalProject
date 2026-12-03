@@ -6,7 +6,10 @@ x:DataType="vm:WatchUserInquiriesViewModel"
              Title="WatchUserInquiriesPage">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to .NET MAUI!"
+            Text="תפקיד המסך: צפייה ברשימת פניות משתמשים 
+תיאור המסך: המסך מציג רשימה של פניות משתמשים במערכת לצורך מעקב ובקרה. ניתן לסנן או לחפש פניות ולבחור פנייה מסוימת כדי לצפות בה או לענות עליה. 
+אלמנטים במסך: רשימת פניות עם כותרת, תאריך וסטטוס לכל פנייה, שדה חיפוש או סינון פניות, כפתור מעבר לצפייה/מענה בפנייה נבחרת.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

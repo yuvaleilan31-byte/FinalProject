@@ -5,6 +5,9 @@
              x:DataType="vm:WelcomeViewModel"
              Title="WelcomePage">
     <VerticalStackLayout>
-        <Label Text="Welcome and picture"></Label>
+        <Label Text="תפקיד המסך: מסך פתיחה / קבלת פנים למשתמש 
+תיאור המסך: המסך מוצג למשתמש בתחילת השימוש באפליקציה ומציג היכרות קצרה ואפשרויות כניסה. ניתן לבחור בו להתחבר לחשבון קיים או להירשם כמשתמש חדש. 
+אלמנטים במסך: תוויות ואיור/לוגו של מסך הפתיחה, כפתור מעבר להתחברות, כפתור מעבר להרשמה.
+"></Label>
     </VerticalStackLayout>
 </ContentPage>

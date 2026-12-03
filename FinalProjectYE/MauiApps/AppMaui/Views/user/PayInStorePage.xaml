@@ -6,7 +6,10 @@ x:DataType="vm:PayInStoreViewModel"
              Title="PayInStorePage">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to .NET MAUI!"
+            Text="תפקיד המסך: תשלום בחנות פיזית דרך האפליקציה
+תיאור המסך: המסך מאפשר למשתמש לבצע תשלום או לממש הטבה/יתרה בעת קנייה בחנות פיזית. ניתן להציג אמצעי תשלום או קוד סריקה ולהשלים את תהליך התשלום בקופה.
+אלמנטים במסך: תצוגת ברקוד או QR לתשלום/מימוש בקופה, שורה נפתחת לבחירת אמצעי תשלום, כרטיס מתנה או הטבה למימוש, תווית המציגה יתרה או סכום זמין.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

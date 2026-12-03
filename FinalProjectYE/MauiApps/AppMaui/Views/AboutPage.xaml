@@ -6,7 +6,11 @@ x:DataType="vm:AboutViewModel"
              Title="AboutPage">
     <VerticalStackLayout>
         <Label 
-            Text="information about the project and how to use it"
+            Text="תפקיד המסך: מידע אודות האפליקציה והפרויקט 
+תיאור המסך: המסך מציג מידע כללי על האפליקציה, מטרתה ופרטי הגרסה או היוצרים. המשתמש יכול לקרוא את המידע ולחזור למסכים האחרים באפליקציה. 
+אלמנטים במסך: תוויות/טקסט עם תיאור האפליקציה ופרטי הגרסה, לוגו או תמונת מיתוג של האפליקציה.
+
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

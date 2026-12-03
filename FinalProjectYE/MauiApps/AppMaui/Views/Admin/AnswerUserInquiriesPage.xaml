@@ -6,7 +6,10 @@ x:DataType="vm:AnswerUserInquiriesViewModel"
              Title="AnswerUserInquiries">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to .NET MAUI!"
+            Text="תפקיד המסך: מענה לפניות משתמשים
+ תיאור המסך: המסך מאפשר לצוות או למנהל המערכת לצפות בפניות שנשלחו על ידי משתמשים ולשלוח להן תשובות. ניתן לקרוא את פרטי הפנייה, להזין מענה ולעדכן את סטטוס הטיפול בפנייה. 
+אלמנטים במסך: תצוגת פרטי הפנייה (נושא, תוכן ופרטי הפונה), שדה קלט לכתיבת התשובה, כפתור שליחת מענה.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

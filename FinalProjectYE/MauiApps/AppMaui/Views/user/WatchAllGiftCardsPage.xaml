@@ -6,7 +6,10 @@ x:DataType="vm:WatchAllGiftCardsViewModel"
              Title="WatchAllGiftCardsPage">
     <VerticalStackLayout>
         <Label 
-            Text="show blocks of gist cards, with ther name, Ex date, price in it and picture"
+            Text="תפקיד המסך: צפייה בכל כרטיסי המתנה של המשתמש 
+תיאור המסך: המסך מציג את כל כרטיסי המתנה שברשות המשתמש ואת מצבם. ניתן לראות יתרה ותוקף לכל כרטיס.
+אלמנטים במסך: בלוק/כרטיס לכל כרטיס מתנה עם שמו, יתרתו ותאריך התפוגה שלו, כפתור מעבר להוספת כרטיס מתנה חדש.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
         

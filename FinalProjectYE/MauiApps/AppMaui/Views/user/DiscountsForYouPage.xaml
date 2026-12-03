@@ -6,7 +6,10 @@ x:DataType="vm:DiscountsForYouViewModel"
              Title="DiscountsForYouPage">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to .NET MAUI!"
+            Text="תפקיד המסך: הצגת הנחות והטבות מותאמות אישית למשתמש 
+תיאור המסך: המסך מציג למשתמש הנחות, הטבות וקופונים המותאמים להעדפותיו או להיסטוריית הפעילות שלו. ניתן לעיין בהטבות המומלצות ולבחור הטבה לצפייה בפרטים או למימוש. 
+אלמנטים במסך: רשימת או כרטיסי הטבות מותאמות אישית (שם, תיאור ותוקף), כפתור או לחיצה על הטבה לצפייה בפרטים.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

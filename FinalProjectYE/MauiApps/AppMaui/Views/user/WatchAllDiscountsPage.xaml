@@ -6,7 +6,10 @@ x:DataType="vm:WatchAllDiscountsViewModel"
              Title="WatchAllDiscountsPage">
     <VerticalStackLayout>
         <Label 
-            Text="Ahow all gits cards and membership cards"
+            Text="תפקיד המסך: צפייה בכל ההנחות, ההטבות והקופונים
+תיאור המסך: המסך מציג את כלל ההנחות, ההטבות והקופונים הזמינים למשתמש או במערכת. ניתן לדפדף בין ההטבות, לסנן אותן ולבחור הטבה לפרטים נוספים או למימוש.
+אלמנטים במסך: רשימת הנחות והטבות עם שם ההטבה, פירוט ההנחה ותאריך תוקף, תפריט או שורה נפתחת לסינון/מיון ההטבות, כפתור או לחיצה לצפייה בפרטי הטבה.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

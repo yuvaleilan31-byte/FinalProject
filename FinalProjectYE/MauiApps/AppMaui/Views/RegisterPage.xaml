@@ -6,33 +6,13 @@ x:DataType="vm:RegisterViewModel"
              Title="RegisterPage">
     <VerticalStackLayout>
         <Label 
-     Text="Register page"
+     Text="תפקיד המסך: הרשמה ויצירת חשבון משתמש חדש 
+תיאור המסך: המסך מאפשר למשתמש חדש לפתוח חשבון באפליקציה על ידי הזנת פרטים בסיסיים. ניתן למלא את הנתונים הנדרשים ולהשלים את ההרשמה למערכת. 
+אלמנטים במסך: שדות קלט לפרטי המשתמש החדש (כגון שם, אימייל וסיסמה), כפתור השלמת הרשמה, כפתור או קישור למעבר למסך התחברות.
+"
      VerticalOptions="Center" 
      HorizontalOptions="Center" />
-        <Entry Text="" 
-Placeholder="enter username" 
-Keyboard="Numeric" />
-        <Label 
-     Text="Register page"
-     VerticalOptions="Center" 
-     HorizontalOptions="Center" />
-        <Entry Text="" 
-Placeholder="enter email" 
-Keyboard="Numeric" />
-        <Label 
-     Text="Register page"
-     VerticalOptions="Center" 
-     HorizontalOptions="Center" />
-        <Entry Text="" 
-Placeholder="enter full name" 
-Keyboard="Numeric" />
-        <Label 
-            Text="Register page"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-        <Entry Text="" 
-       Placeholder="enter password" 
-       Keyboard="Numeric" />
+        
         
     </VerticalStackLayout>
 </ContentPage>

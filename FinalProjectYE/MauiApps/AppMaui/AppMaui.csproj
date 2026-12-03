@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<TargetFrameworks>net11.0-android</TargetFrameworks>
@@ -58,8 +58,16 @@
 		<MauiAsset Include="Resources\Raw\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
 	</ItemGroup>
 
-		  <Compile Remove="Views\user\WatchAllClubMembershipPage.xaml.cs" />
+	<ItemGroup>
+	  <Compile Remove="Views\user\WatchAllClubMembershipPage.xaml.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
 	  <MauiXaml Remove="Views\user\WatchAllClubMembershipPage.xaml" />
+	</ItemGroup>
+
+		   <!-- <Compile Remove="Views\user\WatchAllClubMembershipPage.xaml.cs" />
+	  <MauiXaml Remove="Views\user\WatchAllClubMembershipPage.xaml" /> -->
 
 
 	<ItemGroup>
@@ -122,9 +130,8 @@
 	  <MauiXaml Update="Views\RegisterPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
-	  <MauiXaml Update="Views\user\UpdatePasswordPage.xaml">
-	    <Generator>MSBuild:Compile</Generator>
-	  </MauiXaml>
+	  
+		
 		<MauiXaml Update="Views\user\UpdatePasswordPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>			

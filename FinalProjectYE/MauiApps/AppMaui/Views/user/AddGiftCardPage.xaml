@@ -6,7 +6,10 @@ x:DataType="vm:AddGiftCardViewModel"
              Title="AddGiftCardPage">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to .NET MAUI!"
+            Text="תפקיד המסך: הוספת כרטיס מתנה (Gift Card) 
+תיאור המסך: המסך מאפשר למשתמש להוסיף כרטיס מתנה קיים לחשבונו לצורך צפייה ומימוש. ניתן להזין את קוד הכרטיס או פרטיו ולשמור אותו בארנק או ברשימת הכרטיסים. 
+אלמנטים במסך: שדה קלט לקוד כרטיס המתנה, כפתור הוספת כרטיס מתנה.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

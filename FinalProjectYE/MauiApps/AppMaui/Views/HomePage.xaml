@@ -7,7 +7,9 @@ x:DataType="vm:HomeViewModel"
     <VerticalStackLayout>
 
         <Label 
-            Text="Home page, navigate to login, register, and stay guest"
+            Text="תפקיד המסך: מסך הבית הראשי של האפליקציה תיאור המסך: המסך משמש כנקודת כניסה מרכזית לאחר התחברות או מעבר מהיר לפיצ'רים העיקריים. ניתן לראות בו תקציר מידע, הטבות או קיצורי דרך למסכי ההנחות, כרטיסי המתנה והתשלום. 
+אלמנטים במסך: כפתורי קיצור דרך למסכים מרכזיים (כגון הטבות, כרטיסי מתנה ותשלום בחנות), אזור הטבות או הודעות מרכזיות, תווית ברכה עם שם המשתמש.
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
         <Button

@@ -6,7 +6,11 @@ x:DataType="vm:UpdateUserDetailsViewModel"
              Title="UpdateUserDetailsPage">
     <VerticalStackLayout>
         <Label 
-            Text=""
+            Text="תפקיד המסך: עדכון פרטים אישיים של המשתמש 
+תיאור המסך: המסך מאפשר למשתמש לערוך ולעדכן את פרטיו האישיים בחשבון, כגון שם או פרטי קשר. ניתן לשנות את הנתונים המוצגים ולשמור את העדכונים במערכת.
+אלמנטים במסך: שדות קלט לעריכת פרטי המשתמש (כגון שם מלא, טלפון או אימייל), כפתור שמירת שינויים.
+
+"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>
